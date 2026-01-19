@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://docs.google.com/document/d/1mpRThXzgLVH4GrmWw_r6JSKQJj_OcOEQUHq51AsWRkI",
+      "permanent": true
+    }
+  ]
+}
